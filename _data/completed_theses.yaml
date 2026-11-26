@@ -190,6 +190,11 @@
       institute: TU Berlin
       year: 2026
       pdf_file:
+    - author: Mohamed Ashraf Shokry
+      title: "Geolocation-Aware Vision-Language Models for Earth Observation"
+      institute: TU Berlin
+      year: 2026
+      pdf_file:
 
 - title: Bachelor Theses
   theses:
