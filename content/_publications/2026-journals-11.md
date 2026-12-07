@@ -8,5 +8,5 @@ published_at: "IEEE Journal of Selected Topics in Applied Earth Observations and
 image: 2026-journals-11.png
 bibtex_link:
 pdf_link: https://ieeexplore.ieee.org/document/11825360
-git_link: 
+git_link: https://git.tu-berlin.de/rsim/esgda
 ---
