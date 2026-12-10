@@ -7,7 +7,7 @@ published_at: International Conference on Very Large Databases, Boston, USA, Sep
 
 image: 2026-conferences-03.png
 bibtex_link:
-pdf_link: 
+pdf_link: https://www.vldb.org/pvldb/vol19/p4610-chen.pdf
 git_link: https://github.com/polydbms/earthlake/
 
 ---
