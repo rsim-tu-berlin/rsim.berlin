@@ -195,6 +195,11 @@
       institute: TU Berlin
       year: 2026
       pdf_file:
+    - author: Lorenz Julius Kautzsch
+      title: "Towards Reliable Explanation Methods and Metrics for Remote Sensing Image Scene Classification"
+      institute: TU Berlin
+      year: 2026
+      pdf_file:
 
 - title: Bachelor Theses
   theses:
