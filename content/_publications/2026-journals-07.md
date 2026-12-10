@@ -7,6 +7,6 @@ published_at: "IEEE Access, 2026"
 
 image: 2026-journals-07.png
 bibtex_link:
-pdf_link: 
+pdf_link: https://ieeexplore.ieee.org/document/11573974
 git_link: 
 ---
