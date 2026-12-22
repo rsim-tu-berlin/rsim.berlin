@@ -25,16 +25,16 @@ member_office_hours:
 member_experience:
   title: Education
   list:
-    - period:2026-now
-      title:Msc in Computer Science, Technische Universität Berlin, Germany.
-    - period:2022-2026
-      title:BSc in Applied Computer Science, Georg-August-Universität Göttingen, Germany.
+    - period: 2026-Now
+      title: Msc in Computer Science, Technische Universität Berlin, Germany.
+    - period: 2022-2026
+      title: BSc in Applied Computer Science, Georg-August-Universität Göttingen, Germany.
 
 member_experience_other:
   title: Work Experience
   list:
-    - period:Jan 2027-Now
-      title:Student Research Assistant at BigEarth, BIFOLD & RSiM, TU Berlin, Germany.
+    - period: Jan 2027-Now
+      title: Student Research Assistant at BigEarth, BIFOLD & RSiM, TU Berlin, Germany.
     
 member_tags:
   - AI Agents
