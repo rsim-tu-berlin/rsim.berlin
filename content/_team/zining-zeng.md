@@ -34,7 +34,7 @@ member_experience_other:
   title: Work Experience
   list:
     - period:Jan 2027-Now
-      title: Student Research Assistant at BigEarth, BIFOLD & RSiM, TU Berlin, Germany.
+      title:Student Research Assistant at BigEarth, BIFOLD & RSiM, TU Berlin, Germany.
     
 member_tags:
   - AI Agents
