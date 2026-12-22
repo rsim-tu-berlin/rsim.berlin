@@ -26,7 +26,7 @@ member_experience:
   title: Education
   list:
     - period:2026-now
-      title: Msc in Computer Science, Technische Universität Berlin, Germany.
+      title:Msc in Computer Science, Technische Universität Berlin, Germany.
     - period:2022-2026
       title: BSc in Applied Computer Science, Georg-August-Universität Göttingen, Germany.
 
