@@ -44,7 +44,7 @@ member_tags:
 member_interests:
   title: Research Interests
   list:
-    -AI Agents
-    -Agent Harnesses
-    -Remote Sensing
+  - AI Agents
+  - Agent Harnesses
+  - Remote Sensing
 ---
