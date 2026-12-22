@@ -28,7 +28,7 @@ member_experience:
     - period:2026-now
       title:Msc in Computer Science, Technische Universität Berlin, Germany.
     - period:2022-2026
-      title: BSc in Applied Computer Science, Georg-August-Universität Göttingen, Germany.
+      title:BSc in Applied Computer Science, Georg-August-Universität Göttingen, Germany.
 
 member_experience_other:
   title: Work Experience
